@@ -1,0 +1,6 @@
+@BattleTimeBE_HostAddress = http://localhost:5161
+
+GET {{BattleTimeBE_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
