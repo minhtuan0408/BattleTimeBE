@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BattleTimeBE")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1278b45f10da657c9d3711bed77e47d65a5a2b55")]
 [assembly: System.Reflection.AssemblyProductAttribute("BattleTimeBE")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BattleTimeBE")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

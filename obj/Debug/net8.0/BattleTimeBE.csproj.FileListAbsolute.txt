@@ -144,3 +144,4 @@ C:\Users\Admin\source\repos\BattleTimeBE\BattleTimeBE\obj\Debug\net8.0\refint\Ba
 C:\Users\Admin\source\repos\BattleTimeBE\BattleTimeBE\obj\Debug\net8.0\BattleTimeBE.pdb
 C:\Users\Admin\source\repos\BattleTimeBE\BattleTimeBE\obj\Debug\net8.0\BattleTimeBE.genruntimeconfig.cache
 C:\Users\Admin\source\repos\BattleTimeBE\BattleTimeBE\obj\Debug\net8.0\ref\BattleTimeBE.dll
+C:\Users\Admin\source\repos\BattleTimeBE\BattleTimeBE\obj\Debug\net8.0\BattleTimeBE.sourcelink.json
